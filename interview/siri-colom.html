@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siri Colom | Queer StoRIes Project</title>
+    <link rel="icon" type="image/x-icon" href="/star.ico">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/assets/vendor/mediaelement/mediaelementplayer.min.css">
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1><img src="/images/header_logo.png" alt="Queer Stories Project" /></h1>
+        <nav id="navbar">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div id="flex">
+        <main style="display: flex; flex-direction: column; justify-content: space-evenly; align-items: flex-start; gap: 2rem; margin: 0 auto; max-width: 1100px; padding: 2rem;">
+          
+          <!-- Back to Archive Button -->
+          <div id="back-to-archive">
+            <a href="/archive.html" class="archive-btn">Go Back to Archive</a>
+          </div>
+
+          <!-- Interview Content Section -->
+          <div style="display: flex; flex-direction: row; gap: 2rem;">
+            <!-- Interviewee Image -->
+            <img src="https://provlibdigital.org/sites/default/files/styles/large/public/2024-01/109-07-01_09.png" alt="Siri Colom">
+            <div style="display: flex; flex-direction: column; align-items: flex-start; justify-content: space-evenly;">
+              <!-- Interviewee Name -->
+              <h2>Siri Colom</h2>
+              
+              <!-- Interviewee Description -->
+              <p style="font-size: 20px;">Interview with Siri Colom by Claire Caldwell. Siri is an Assistant Professor of Sociology at Worcester State University. She identifies as a gay woman. She is white and Puerto Rican. Topics in order of discussion include: growing up in a Seventh Day Adventist community, sexism and homophobia in the Church, attending Tufts University and studying abroad in Spain, pursuing a PhD at Berkeley, and her self-awareness and coming out process. Siri also discusses her wedding in San Francisco, navigating California’s legal status before same-sex marriage was legal, and her journey with fertility clinics to become a parent.</p>
+            </div>
+          </div>
+
+          <!-- Audio Section -->
+          <div id="entry-audio">
+            <h3>Listen to the Oral History</h3>
+            <!-- Audio File URL -->
+            <audio id="audio-player" width="100%" height="100%" controls>
+              <source src="https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_09A.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+
+          <!-- Transcript Section -->
+          <div id="files-download-list">
+            <h3>Download Files</h3>
+            <!-- Audio Download -->
+            <a href="https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_09A.mp3" download>Download Audio (MP3)</a>
+            <!-- Transcript Download -->
+            <a href="https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_09B-Thumbnail%20Image.png" download>Download Transcript (PDF)</a>
+          </div>
+
+          <!-- Metadata Section -->
+          <div id="entry-metadata">
+            <h3>Metadata</h3>
+            <ul>
+              <li><strong>Date of Interview:</strong> 2024-01</li>
+              <li><strong>Interview Length:</strong> 1:02:54</li>
+              <li><strong>Tags:</strong> Seventh-Day Adventists, Racially mixed people, Sociology, Coming out (Sexual orientation), Same-sex marriage, Same-sex parents, Fertility clinics, Homophobia, Lesbians, LGBTQ+ people, Lesbian families</li>
+              <li><strong>Location:</strong> San Francisco, California</li>
+              <li><strong>Interviewer:</strong> Claire Caldwell</li>
+            </ul>
+          </div>
+        </main>
+      </div>
+
+      <footer>
+        <h3>© 2024 Queer StoRIes Project</h3>
+      </footer>
+    </div>
+
+    <script src="/assets/vendor/mediaelement/mediaelement-and-player.min.js"></script>
+    <script>
+      // Initialize MediaElement.js 
+      $(document).ready(function() {
+        $('#audio-player').mediaelementplayer({
+          features: ['playpause', 'current', 'progress', 'duration', 'volume'],
+          stretching: 'responsive',
+          startVolume: 0.8, // Set the default volume
+          iconSprite: '/assets/vendor/mediaelement/mejs-controls.svg',  // Set the correct path to the SVG,
+          success: function(mediaElement, originalNode, instance) {
+            console.log('MediaElement.js initialized:', mediaElement);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

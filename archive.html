@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archive | Queer StoRIes Project</title>
+    <link rel="icon" type="image/x-icon" href="/star.ico" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>
+          <img src="/images/header_logo.png" alt="Queer Stories Project" />
+        </h1>
+        <nav id="navbar">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div id="flex">
+        <main>
+          <div id="search-area">
+            <div id="search-group">
+              <form id="search-form">
+                <input
+                  type="text"
+                  id="search-input"
+                  placeholder="Enter search term..."
+                />
+                <button type="submit" id="search-button">Search</button>
+              </form>
+              <div class="search-options">
+                <button id="sort-toggle-button" class="sort-toggle-button">
+                  Sort: A-Z
+                </button>
+
+                <div class="tag-selector-wrapper">
+                  <select id="tag-dropdown" class="tag-selector">
+                    <option value="" disabled selected>Select a Tag</option>
+                    <!-- Options will be dynamically populated -->
+                  </select>
+                  <button
+                    id="clear-tag-button"
+                    class="clear-tag-button"
+                    title="Clear Tag"
+                  >
+                    ✕
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="archive-grid" id="archive-grid">
+            <!-- Entries will be dynamically generated here -->
+          </div>
+        </main>
+      </div>
+
+      <footer>
+        <h3>© 2024 Queer StoRIes Project</h3>
+      </footer>
+    </div>
+
+    <!-- Updated scripts -->
+    <script src="./search.js"></script>
+  </body>
+</html>

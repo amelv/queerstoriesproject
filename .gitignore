@@ -1,0 +1,6 @@
+backups/
+qsp-ohd-test/
+.env
+.DS_Store
+node_modules/
+_site/

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Page Not Found | Queer StoRIes Project</title>
+    <link rel="icon" type="image/x-icon" href="/star.ico">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1><img src="/images/header_logo.png" alt="Queer Stories Project"/></h1>
+        <nav id="navbar">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div id="flex">
+        <main style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2rem; margin: 0 auto; max-width: 1100px; padding: 2rem;">
+          
+          <!-- 404 Content Section -->
+          <div style="text-align: center;">
+            <h2>Oops! Page Not Found</h2>
+            <p style="font-size: 20px;">The page you're looking for doesn't seem to exist. It might have been moved or deleted.</p>
+            <p style="font-size: 18px;">Don't worry! You can still explore the amazing stories and interviews in our archive.</p>
+          </div>
+
+          <!-- Back to Home and Archive Buttons -->
+          <div style="display: flex; gap: 2rem;">
+            <a href="/" class="archive-btn" style="text-decoration: none; padding: 1rem 2rem; background-color: #0073e6; color: white; border-radius: 5px;">Go to Home</a>
+            <a href="/archive.html" class="archive-btn" style="text-decoration: none; padding: 1rem 2rem; background-color: #ff6600; color: white; border-radius: 5px;">Explore Archive</a>
+          </div>
+        </main>
+      </div>
+
+      <footer>
+        <h3>© 2024 Queer StoRIes Project</h3>
+      </footer>
+    </div>
+
+    <script src="/assets/vendor/mediaelement/mediaelement-and-player.min.js"></script>
+    <script>
+      // Initialize MediaElement.js (If any media elements are used on the page in the future)
+      $(document).ready(function() {
+        $('#audio-player').mediaelementplayer({
+          features: ['playpause', 'current', 'progress', 'duration', 'volume'],
+          stretching: 'responsive',
+          startVolume: 0.8,
+          iconSprite: '/assets/vendor/mediaelement/mejs-controls.svg',
+          success: function(mediaElement, originalNode, instance) {
+            console.log('MediaElement.js initialized:', mediaElement);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

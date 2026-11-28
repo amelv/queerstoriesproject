@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Queer StoRIes Project</title>
+    <link rel="icon" type="image/x-icon" href="/star.ico" />
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="container">
+      <!-- Header -->
+      <div id="header">
+        <h1>
+          <img src="/images/header_logo.png" alt="Queer Stories Project" />
+        </h1>
+        <nav id="navbar">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div id="flex">
+        <main>
+          <!-- About Section -->
+          <section class="section-block">
+            <div class="section-content">
+              <h2>About the Queer StoRIes Project</h2>
+              <p>
+                The Queer StoRIes Project is a community-driven initiative
+                dedicated to collecting and preserving the oral histories of
+                LGBTQ+ individuals in Rhode Island. Our mission is to amplify
+                queer voices and provide a platform where their stories can be
+                shared, celebrated, and remembered for future generations.
+              </p>
+              <p>
+                We believe that every story holds value, and our goal is to
+                highlight the diverse experiences of queer Rhode Islanders, from
+                struggles and triumphs to everyday life. Through interviews,
+                archives, and events, we foster a sense of belonging and build
+                bridges across generations.
+              </p>
+            </div>
+          </section>
+
+          <!-- Call to Action -->
+          <section class="section-block green-background">
+            <div class="section-content">
+              <h2>Join Us in Amplifying Queer Voices</h2>
+              <p>
+                Are you passionate about storytelling and community engagement?
+                The Queer StoRIes Project is looking for volunteers,
+                interviewers, transcribers, and community members to help us
+                continue gathering the important stories of our queer community.
+              </p>
+              <p>
+                Whether you're interested in volunteering or contributing your
+                story, we want to hear from you. Help us keep this archive
+                growing and ensure that future generations have access to these
+                important narratives.
+              </p>
+              <button onclick="window.location.href='/volunteer'">
+                Become a Volunteer
+              </button>
+            </div>
+          </section>
+
+          <!-- Contact Form -->
+          <section class="section-block">
+            <div class="section-content">
+              <h2>Contact Us</h2>
+              <form
+                id="contact-form"
+                action="mailto:queerstories@example.com"
+                method="POST"
+                enctype="text/plain"
+              >
+                <div class="form-group">
+                  <label for="name">Your Name:</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="Enter your name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Your Email:</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="Enter your email"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="message">Your Message:</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    placeholder="Enter your message"
+                  ></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+              </form>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <!-- Footer -->
+      <footer>
+        <h3>© 2024 Queer StoRIes Project</h3>
+      </footer>
+    </div>
+  </body>
+</html>
