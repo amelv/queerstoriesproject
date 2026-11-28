@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -60,8 +60,8 @@
             <h3>Download Files</h3>
             <!-- Audio Download -->
             <a href="https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_01A.mp3" download>Download Audio (MP3)</a>
+            <span class="transcript-note">Transcript not available at this time.</span>
             <!-- Transcript Download -->
-            <a href="https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_01A-Service%20File.mp3" download>Download Transcript Audio (MP3)</a>
           </div>
 
           <!-- Metadata Section -->
@@ -77,5 +77,24 @@
           </div>
         </main>
       </div>
+      <footer>
+        <h3>© 2026 Queer StoRIes Project</h3>
+      </footer>
+    </div>
 
-      <
+    <script src="/assets/vendor/mediaelement/mediaelement-and-player.min.js"></script>
+    <script>
+      $(document).ready(function() {
+        $('#audio-player').mediaelementplayer({
+          features: ['playpause', 'current', 'progress', 'duration', 'volume'],
+          stretching: 'responsive',
+          startVolume: 0.8,
+          iconSprite: '/assets/vendor/mediaelement/mejs-controls.svg',
+          success: function(mediaElement, originalNode, instance) {
+            console.log('MediaElement.js initialized:', mediaElement);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

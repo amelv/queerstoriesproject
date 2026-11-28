@@ -1153,3 +1153,12 @@ footer a:focus-visible {
     max-height: none;
   }
 }
+
+.transcript-note {
+  color: #6b5a68;
+  font-size: 0.95rem;
+}
+
+.transcript-note {
+  display: block;
+}
