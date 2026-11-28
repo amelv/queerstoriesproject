@@ -295,11 +295,11 @@
     "url": "/interview/shey-rivera"
   },
   {
-    "id": "109-07-01_03A",
+    "id": "109-07-02_12A",
     "name": "Vanessa Flores-Maldonado",
-    "interviewer": "Jesus DeJesus",
+    "interviewer": "Alejandra Gonzalez",
     "description": "Vanessa is a social justice activist and co-director of PrYSM in Providence; R.I. She identifies as a queer Latina; first generation immigrant; organizer and survivor. Topics in order of discussion include:growing up in Los Angeles with undocumented immigrant family members and having minimal experiences with white people; going to Brown University and the challenges of adapting to a predominantly white; privileged space; early activist work in Los Angeles with youth; activism work in Providence centered on youth; police violence and impact on queer people of color; gun violence; challenges for queer people of color within the LGBTQ community and the predominance of white; wealthy gay men in community organizing roles; social justice issues related to marginalized people within the LGBTQ community including people of color; trans people; disabled people; sex workers and immigrants.",
-    "date": "2024-01",
+    "date": "Spring 2020",
     "tags": [
       "Latinx activists",
       "LGBTQ activists",
@@ -311,10 +311,10 @@
       "Queer political activists"
     ],
     "location": "Providence, Rhode Island",
-    "audio": "https://provlibdigital.org/_flysystem/fedora/2024-01/109-07-01_03A.mp3",
-    "transcript": "https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_03A-Service%20File.mp3",
-    "image": "https://provlibdigital.org/sites/default/files/styles/large/public/2024-01/109-07-01_03.png",
-    "duration": "0:31:40",
+    "audio": "https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_02_12A.mp3",
+    "transcript": "",
+    "image": "https://provlibdigital.org/sites/default/files/styles/large/public/2024-01/109-07-02_12.png",
+    "duration": "0:42:54",
     "url": "/interview/vanessa-flores-maldonado"
   },
   {
@@ -326,8 +326,8 @@
     "tags": [
       "Transgender men",
       "Transgender",
-      "Harassment", 
-      "Drag queens", 
+      "Harassment",
+      "Drag queens",
       "Drag performance"
     ],
     "location": "Providence, Rhode Island",
@@ -335,7 +335,7 @@
     "transcript": "https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_04C.pdf",
     "image": "https://provlibdigital.org/sites/default/files/styles/large/public/2024-01/109-07-01_04.png",
     "duration": "1:56:41",
-    "url": "/interview/jazzmen-lee-johnson"
+    "url": "/interview/julian-vargas"
   },
   {
     "id": "109-07-01_05A",
@@ -391,31 +391,31 @@
     "url": "/interview/mj-robinson"
   },
   {
-    "id": "109-07-01_06A",
+    "id": "109-07-01_07A",
     "name": "Rex Labeau",
     "interviewer": "Eli Adams",
     "description": "Rex lives in Newport; Rhode Island and is an artist and activist. They work in public health and are an active Unitarian Universalist and member of the Channing Memorial Church. They identify as genderqueer; trans; nonbinary; asexual; white and neurodivergent / autistic. Topics in order of discussion include: dinosaurs and gender; coming to an understanding of gender and sexuality during childhood and young adulthood; comics; TGI Networks support group 'Borderlands'; legally changing their name and pronouns; Rhode Island and the difference between the queer community in Newport and Providence; involvement in the Unitarian Universalist church; getting diagnosed with autism; job discrimination; a career change from oceanography to public health; artwork and creative process; being homeschooled; growing up with a parent in the Navy.",
     "date": "2024-01",
     "tags": [
-      "Asexuality (sexual orientation)", 
-      "Bisexuality", 
-      "Dinosaurs", 
-      "Unitarian Universalists", 
-      "Unitarian Universalist LGBTQ people", 
-      "Autistic people", 
-      "Home schooling", 
-      "Public health", 
-      "Transphobia", 
-      "Asexual people", 
-      "Legal name change", 
-      "Anti-transgender discrimination", 
+      "Asexuality (sexual orientation)",
+      "Bisexuality",
+      "Dinosaurs",
+      "Unitarian Universalists",
+      "Unitarian Universalist LGBTQ people",
+      "Autistic people",
+      "Home schooling",
+      "Public health",
+      "Transphobia",
+      "Asexual people",
+      "Legal name change",
+      "Anti-transgender discrimination",
       "Non-binary people"
     ],
     "location": "Newport, Rhode Island",
-    "audio": ["https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_06A.mp3", "https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_06A.mp3"],
+    "audio": "https://provlibdigital.org/_flysystem/fedora/2024-01/109_07_01_07A.mp3",
     "transcript": "https://provlibdigital.org/_flysystem/fedora/2024-01/109-07-01_07C.pdf",
     "image": "https://provlibdigital.org/sites/default/files/styles/large/public/2024-01/109-07-01_07.png",
-    "duration": "1:35:10",
+    "duration": "0:36:08",
     "url": "/interview/rex-labeau"
   },
   {
@@ -610,7 +610,6 @@
     "duration": "0:51:54",
     "url": "/interview/anthony-maselli"
   },
-
   {
     "id": "109-07-02_03A",
     "name": "Billy Mencer Ackerly",

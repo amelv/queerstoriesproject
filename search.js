@@ -96,6 +96,7 @@ function sortEntries(entries) {
 // Toggle sort order
 $('#sort-toggle-button').on('click', function () {
     sortOrder = sortOrder === 'asc' ? 'desc' : 'asc';
+    $(this).text(sortOrder === 'asc' ? 'Sort: A-Z' : 'Sort: Z-A');
     const query = $('#search-input').val().trim().toLowerCase();
     const selectedTag = $('#tag-dropdown').val();
     performSearchAndFilter(query, selectedTag);
