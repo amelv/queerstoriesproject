@@ -905,3 +905,70 @@ strong {
     /* this removes the underline */
   }
 }
+
+#people {
+  scroll-margin-top: 2rem;
+}
+
+.people-section {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.people-intro {
+  max-width: 46rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.project-director {
+  max-width: 38rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.project-director h3 {
+  margin-bottom: 0.25rem;
+}
+
+.project-director .role {
+  font-weight: bold;
+  margin: 0 0 0.75rem;
+}
+
+.project-director p {
+  margin: 0.35rem 0;
+}
+
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.4rem 1.5rem;
+  width: 100%;
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.people-grid li {
+  line-height: 1.4;
+}
+
+.team-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 500px) {
+  .people-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .people-intro,
+  .project-director {
+    text-align: left;
+  }
+}
