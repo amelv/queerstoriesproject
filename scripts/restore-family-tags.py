@@ -26,10 +26,13 @@ FAMILY = [
     "Mexican-American families", "Drag families", "Drag fathers",
 ]
 
-ETHNIC = [
-    "Puerto Ricans", "Dominican Americans", "Cape Verdean Americans",
-    "Narragansett Indian Tribe", "Taino people",
-]
+ETHNIC = {
+    "Puerto Ricans": "Puerto Ricans",
+    "Dominican Americans": "Dominican Americans",
+    "Cape Verdean Americans": "Cape Verdean Americans",
+    "Narragansett Indian Tribe": "Narragansett people",
+    "Taino people": "Taino people",
+}
 
 
 def main():
@@ -47,7 +50,7 @@ def main():
         slug = (record.get("url") or "").rstrip("/").split("/")[-1]
         source = original.get(slug, [])
         family = [t for t in source if t in FAMILY]
-        ethnic = [t for t in source if t in ETHNIC]
+        ethnic = [ETHNIC[t] for t in source if t in ETHNIC]
         if not family and not ethnic:
             continue
         tags = []
